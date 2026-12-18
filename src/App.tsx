@@ -17,6 +17,8 @@ import {
 import { GarmentCard } from './components/GarmentCard';
 import { GarmentDetailModal } from './components/GarmentDetailModal';
 import { SavedDrawer } from './components/SavedDrawer';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { OfflineIndicator } from './components/OfflineIndicator';
 
 type SortOption = 'featured' | 'price-asc' | 'price-desc';
 
@@ -183,8 +185,9 @@ export default function App() {
             </button>
           </nav>
 
-          {/* Zona 3: Acción contextual (Buscar + Guardados) */}
-          <div className="flex items-center gap-1 shrink-0">
+          {/* Zona 3: Acción contextual (Instalar PWA + Buscar + Guardados) */}
+          <div className="flex items-center gap-1.5 shrink-0">
+            <PWAInstallButton />
             <button
               type="button"
               onClick={() => setSearchOpen((prev) => !prev)}
@@ -500,6 +503,8 @@ export default function App() {
           setSavedIds((prev) => prev.filter((item) => item !== id))
         }
       />
+
+      <OfflineIndicator />
     </div>
   );
 }

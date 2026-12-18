@@ -1,3 +1,16 @@
+import diorJacketImg from '../assets/images/garment_dior_jacket_1797593158329.jpg';
+import hermesTrenchImg from '../assets/images/garment_hermes_trench_1797593158515.jpg';
+import versaceShirtImg from '../assets/images/garment_versace_shirt_1797593157751.jpg';
+import gucciCoatImg from '../assets/images/garment_gucci_coat_1797593158887.jpg';
+import balenciagaHoodieImg from '../assets/images/garment_balenciaga_hoodie_1797593161377.jpg';
+import pradaJacketImg from '../assets/images/garment_prada_jacket_1797593159792.jpg';
+import nikeAcgJacketImg from '../assets/images/garment_nike_acg_jacket_1797593479921.jpg';
+import nikeTechFleeceImg from '../assets/images/garment_nike_tech_fleece_1797593480346.jpg';
+import hermesKnitImg from '../assets/images/garment_hermes_knit_1797593480523.jpg';
+import gucciTrousersImg from '../assets/images/garment_gucci_trousers_1797593480994.jpg';
+import pradaShirtImg from '../assets/images/garment_prada_shirt_1797593481181.jpg';
+import balenciagaLeatherImg from '../assets/images/garment_balenciaga_leather_1797593480427.jpg';
+
 export type BrandName =
   | 'Dior'
   | 'Hermès'
@@ -148,7 +161,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco especializada. Planchado a vapor suave.',
     description:
       'Chaqueta de sastrería inspirada en la icónica silueta de la maison parisina. Confeccionada en sarga compacta de lana virgen azul noche con solapa de muesca precisa, bolsillos con tapeta y forro interior jacquard Dior Oblique tonal.',
-    primaryImage: '/src/assets/images/garment_dior_jacket_1797593158329.jpg',
+    primaryImage: diorJacketImg,
     silhouette: 'blazer',
     palette: {
       primary: '#161F33',
@@ -271,7 +284,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco profesional. Retirar hebilla antes de limpiar.',
     description:
       'Gabardina cruzada elaborada artesanalmente en cachemira doble faz sin forro convencional, con costuras cosidas a mano en los talleres de París. Incluye cinturón con hebilla forrada en piel de becerro Barénia y botones de cuerno.',
-    primaryImage: '/src/assets/images/garment_hermes_trench_1797593158515.jpg',
+    primaryImage: hermesTrenchImg,
     silhouette: 'trench',
     palette: {
       primary: '#B08962',
@@ -394,7 +407,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco delicada. No usar lejía ni secadora.',
     description:
       'Camisa de manga larga confeccionada en sarga fluida de pura seda italiana con el emblemático estampado Barocco en dorado y negro. Cuello clásico italiano, tapeta oculta parcial y botones dorados Medusa en puños y cuello.',
-    primaryImage: '/src/assets/images/garment_versace_shirt_1797593157751.jpg',
+    primaryImage: versaceShirtImg,
     silhouette: 'shirt',
     palette: {
       primary: '#18181B',
@@ -517,7 +530,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco únicamente. Guardar en funda transpirable.',
     description:
       'Abrigo cruzado de línea arquitectónica realizado en paño jacquard marrón espresso con sutil tejido monograma tono sobre tono. Solapas de pico pronunciadas, bolsillos frontales con solapa y forro interior satinado.',
-    primaryImage: '/src/assets/images/garment_gucci_coat_1797593158887.jpg',
+    primaryImage: gucciCoatImg,
     silhouette: 'coat',
     palette: {
       primary: '#4B3A2C',
@@ -640,7 +653,7 @@ export const GARMENTS: Garment[] = [
     care: 'Lavar a mano o a máquina en frío (30 °C) del revés. Secado en plano.',
     description:
       'Sudadera con capucha de volumen arquitectónico confeccionada en felpa rizada de algodón orgánico de alto gramaje con lavado mineral efecto desgastado. Presenta capucha doble sin cordones, bolsillo canguro reforzado y puños acanalados de gran densidad.',
-    primaryImage: '/src/assets/images/garment_balenciaga_hoodie_1797593161377.jpg',
+    primaryImage: balenciagaHoodieImg,
     silhouette: 'hoodie',
     palette: {
       primary: '#26282B',
@@ -763,7 +776,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco profesional sin hidrocarburos. Planchar con paño.',
     description:
       'Sobrecamisa técnica de líneas puras confeccionada en Re-Nylon regenerado de alta densidad con acabado mate hidrorepelente. Incorpora cremallera bidireccional metálica cepillada, bolsillos ribeteados ocultos y puños con broche oculto.',
-    primaryImage: '/src/assets/images/garment_prada_jacket_1797593159792.jpg',
+    primaryImage: pradaJacketImg,
     silhouette: 'overshirt',
     palette: {
       primary: '#161618',
@@ -886,7 +899,7 @@ export const GARMENTS: Garment[] = [
     care: 'Lavar a máquina en frío (30 °C) con detergente técnico. Reactivar DWR.',
     description:
       'Chaqueta impermeable de tres capas pensada para clima extremo. Incorpora membrana transpirable Storm-FIT ADV con costuras totalmente selladas, capucha anatómica regulable, cremalleras de ventilación y codos preformados.',
-    primaryImage: '/src/assets/images/garment_nike_acg_jacket_1797593479921.jpg',
+    primaryImage: nikeAcgJacketImg,
     silhouette: 'shell',
     palette: {
       primary: '#1E2421',
@@ -1010,7 +1023,7 @@ export const GARMENTS: Garment[] = [
     care: 'Lavar a máquina en frío. No planchar impresiones ni cintas selladas.',
     description:
       'Sudadera con cremallera completa confeccionada en tejido Fleece térmico de doble cara que retiene el calor sin añadir peso. Mantiene las emblemáticas líneas en chevrón a 26° inspiradas en la chaqueta Windrunner original y bolsillos laterales con cremallera.',
-    primaryImage: '/src/assets/images/garment_nike_tech_fleece_1797593480346.jpg',
+    primaryImage: nikeTechFleeceImg,
     silhouette: 'hoodie',
     palette: {
       primary: '#9EA3A8',
@@ -1133,7 +1146,7 @@ export const GARMENTS: Garment[] = [
     care: 'Lavar a mano en agua fría con jabón neutro. Secar sobre toalla.',
     description:
       'Jersey de cuello vuelto confeccionado en hilo combinado de cachemira escocesa y seda morera de galga 18. Ofrece un tacto ultraligero ideal para vestir bajo americana o abrigo, con remates en canalé fino.',
-    primaryImage: '/src/assets/images/garment_hermes_knit_1797593480523.jpg',
+    primaryImage: hermesKnitImg,
     silhouette: 'knit',
     palette: {
       primary: '#4A433D',
@@ -1251,7 +1264,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza en seco profesional. Planchar siguiendo la raya frontal.',
     description:
       'Pantalón sastre de doble pinza confeccionado en gabardina de lana virgen con caída fluida. Detalle lateral de trabilla con aplique metálico dorado, cierre oculto por corchete y bajos con vuelta sastre.',
-    primaryImage: '/src/assets/images/garment_gucci_trousers_1797593480994.jpg',
+    primaryImage: gucciTrousersImg,
     silhouette: 'trousers',
     palette: {
       primary: '#232326',
@@ -1374,7 +1387,7 @@ export const GARMENTS: Garment[] = [
     care: 'Lavar a máquina ciclo suave 30 °C. Planchar a temperatura media.',
     description:
       'Camisa de corte arquitectónico confeccionada en popelín de algodón egipcio de fibra extralarga. Cuello limpio abotonado con puntas definidas, bolsillo plano en el pecho y botones de nácar natural.',
-    primaryImage: '/src/assets/images/garment_prada_shirt_1797593481181.jpg',
+    primaryImage: pradaShirtImg,
     silhouette: 'shirt',
     palette: {
       primary: '#F4F4F2',
@@ -1497,7 +1510,7 @@ export const GARMENTS: Garment[] = [
     care: 'Limpieza exclusiva en especialistas en piel.',
     description:
       'Cazadora escultural en piel de cordero plena flor tratada con acabado mate ligeramente granulada. Presenta hombros extendidos, cuello alto estructurado, cremallera gruesa metálica y corte boxy.',
-    primaryImage: '/src/assets/images/garment_balenciaga_leather_1797593480427.jpg',
+    primaryImage: balenciagaLeatherImg,
     silhouette: 'overshirt',
     palette: {
       primary: '#19191B',
