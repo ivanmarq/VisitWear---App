@@ -1,0 +1,6 @@
+{
+  "name": "Maison Archivo",
+  "description": "Catálogo móvil de moda de lujo y prendas seleccionadas de Dior, Hermès, Versace, Gucci, Balenciaga, Prada y Nike con medidas, materiales y enlace oficial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
