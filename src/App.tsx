@@ -285,16 +285,20 @@ export default function App() {
               role="tab"
               aria-selected={selectedBrand === 'Todas'}
               onClick={() => setSelectedBrand('Todas')}
-              className={`min-h-[44px] px-4 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
+              className={`min-h-[44px] px-4 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                 selectedBrand === 'Todas'
                   ? 'bg-[#09090B] text-white'
                   : 'bg-white border border-zinc-200 text-zinc-700 hover:border-zinc-400'
               }`}
             >
-              Todas las marcas
+              <span>Todas las marcas</span>
+              <span className={`text-xs tabular-nums ${selectedBrand === 'Todas' ? 'text-white/70' : 'text-zinc-400'}`}>
+                {GARMENTS.length}
+              </span>
             </button>
             {BRANDS.map((brand) => {
               const active = selectedBrand === brand;
+              const brandCount = GARMENTS.filter((g) => g.brand === brand).length;
               return (
                 <button
                   key={brand}
@@ -302,13 +306,16 @@ export default function App() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setSelectedBrand(brand)}
-                  className={`min-h-[44px] px-4 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
+                  className={`min-h-[44px] px-4 rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                     active
                       ? 'bg-[#09090B] text-white'
                       : 'bg-white border border-zinc-200 text-zinc-700 hover:border-zinc-400'
                   }`}
                 >
-                  {brand}
+                  <span>{brand}</span>
+                  <span className={`text-xs tabular-nums ${active ? 'text-white/70' : 'text-zinc-400'}`}>
+                    {brandCount}
+                  </span>
                 </button>
               );
             })}
