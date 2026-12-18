@@ -7,7 +7,6 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
-    // Base relativa para compatibilidad inmediata con GitHub Pages (subrutas /<repo>/) y raíz /
     base: './',
     plugins: [
       react(),
@@ -95,17 +94,33 @@ export default defineConfig(() => {
           type: 'module',
         },
       }),
-      // Copies src/assets into dist/ so any root-relative assets still resolve. Do not remove.
+      // Copies src/assets into dist/ and mirrors the compiled build into docs/ for zero-config GitHub Pages branch hosting.
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-unbundled-src-assets-and-docs',
         apply: 'build',
+        enforce: 'post',
         closeBundle(error?: Error): void {
           if (error) {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
+          const docsDir = path.resolve(__dirname, 'docs');
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
+
+          if (fs.existsSync(distDir)) {
+            fs.rmSync(docsDir, { recursive: true, force: true });
+            fs.cpSync(distDir, docsDir, { recursive: true, force: true });
+            const docsAistudio = path.join(docsDir, 'assets', 'aistudio');
+            if (fs.existsSync(docsAistudio)) {
+              fs.rmSync(docsAistudio, { recursive: true, force: true });
+            }
+            const docsSrc = path.join(docsDir, 'src');
+            if (fs.existsSync(docsSrc)) {
+              fs.rmSync(docsSrc, { recursive: true, force: true });
+            }
+          }
+
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, { recursive: true, force: true });
           }
